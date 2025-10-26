@@ -1,7 +1,6 @@
 const express = require("express")
+const authController = require("../controllers/auth.controller")
 const Router = express()
 
-Router.get("/signin",(req,res)=>{
-    res.send("sing in ")
-})
+Router.post("/signin",authController.signin)
 module.exports = Router
